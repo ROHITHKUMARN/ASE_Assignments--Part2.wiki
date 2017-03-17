@@ -1,3 +1,7 @@
+#
+***
+This application is extension to assignment 7 with ionic Oauth Plugin
+
 # Wireframe Design Screens
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/Welcomepage_design.png)
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/Login%20Page_design.png)
