@@ -11,6 +11,5 @@
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/Mobile_Register.jpg)
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/GoogleSignIn.jpg)
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/GoogleSignIn2.jpg)
-![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/GoogleSignIn3.jpg)
-![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/Mobile_Home_before_input.jpg)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--(https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/Mobile_Home_before_input.jpg)
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment8_ionicplugin/Documentation/Mobile_Home.jpg)
