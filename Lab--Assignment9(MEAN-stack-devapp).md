@@ -1,6 +1,6 @@
 # LAB Assignment 9
 ### AIM: To design and develop mashup application using custom REST call
-#Wireframe Design
+#  Wireframe Design
 ###  Initial page design
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment9_NodeJS/Documentation/initialpage_design.jpg)
 ###  Output screen design
