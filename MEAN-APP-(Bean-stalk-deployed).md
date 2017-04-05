@@ -1,1 +1,11 @@
-Hi...
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/Registerpage.png)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/Loginpagedesign.png)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/Update:delete.png)
+![register](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/loginui.PNG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/Mongodb.png)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/updatebefore.JPG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/updateafter.JPG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/noofusers.JPG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/deletebefore.JPG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/deleteafter.JPG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/users.JPG)
