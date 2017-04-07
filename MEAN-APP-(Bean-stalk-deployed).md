@@ -23,3 +23,4 @@
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/deleteafter.JPG)
 ### Page displaying no.of users after performing delete operation
 ![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/users.JPG)
+![](https://github.com/ROHITHKUMARN/ASE_Assignments--Part2/blob/master/LabAssignment10_MeanApp/Documentation/aws.JPG)
